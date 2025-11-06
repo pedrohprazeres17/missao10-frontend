@@ -1,0 +1,123 @@
+/* 1. O "Card" (Nosso container principal) */
+.card {
+  background-color: var(--cor-fundo-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 2.5em; /* Aumentamos o padding */
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h1 {
+  margin-bottom: 0.5em;
+  color: #fff; /* Título mais branco */
+}
+
+.card p {
+  margin-bottom: 1.5em;
+  color: var(--cor-texto-secundario);
+}
+
+/* 2. Estilos do Formulário */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Espaço entre o label e o input */
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1em;
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  color: var(--cor-texto-principal);
+}
+
+/* 3. Estilos de Botões */
+button {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1em;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: var(--cor-destaque);
+  color: #fff;
+}
+
+button:hover {
+  background-color: #535bf2;
+}
+
+button:disabled {
+  background-color: var(--cor-borda);
+  cursor: not-allowed;
+}
+
+/* 4. Estilos de Feedback (Erro, Loading) */
+.error-message {
+  background-color: rgba(255, 107, 107, 0.1);
+  border: 1px solid var(--cor-erro);
+  color: var(--cor-erro);
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.loading-message {
+  color: var(--cor-texto-secundario);
+  text-align: center;
+  font-style: italic;
+}
+
+/* 5. Estilos da Página de Piadas */
+.piada-container {
+  min-height: 100px;
+  display: grid;
+  place-items: center;
+}
+
+.piada-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5em;
+}
+
+.piada-header h1 {
+  margin: 0; /* Remove a margem do h1 */
+}
+
+.button-logout {
+  background-color: transparent;
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-texto-secundario);
+  width: auto; /* Tamanho automático */
+  padding: 8px 12px;
+  font-size: 0.9em;
+}
+
+.button-logout:hover {
+  background-color: var(--cor-fundo);
+  border-color: var(--cor-texto-secundario);
+}
+
+blockquote {
+  font-size: 1.3em;
+  font-style: italic;
+  border-left: 4px solid var(--cor-destaque);
+  padding-left: 15px;
+  color: var(--cor-texto-principal);
+}
